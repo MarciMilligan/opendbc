@@ -1708,16 +1708,27 @@
     ],
     "package": "Highway Driving Assist II"
   },
-  "Hyundai Ioniq 5 PE (with HDA II & LFA2) 2025-26": {
+  "Hyundai Ioniq 5 PE (with HDA II & LFA2) 2025-27": {
     "platform": "HYUNDAI_IONIQ_5_PE",
     "make": "Hyundai",
     "brand": "hyundai",
     "model": "Ioniq 5 PE (with HDA II & LFA2)",
     "year": [
       "2025",
-      "2026"
+      "2026",
+      "2027"
     ],
     "package": "Highway Driving Assist II & Lane Follow Assist 2"
+  },
+  "Hyundai Ioniq 5 PE (without HDA II, LFA2) 2025": {
+    "platform": "HYUNDAI_IONIQ_5_PE",
+    "make": "Hyundai",
+    "brand": "hyundai",
+    "model": "Ioniq 5 PE (without HDA II, LFA2)",
+    "year": [
+      "2025"
+    ],
+    "package": "Highway Driving Assist & Lane Follow Assist 2"
   },
   "Hyundai Ioniq 6 (with HDA II) 2023-24": {
     "platform": "HYUNDAI_IONIQ_6",
@@ -2018,6 +2029,17 @@
     ],
     "package": "Highway Driving Assist II & Lane Follow Assist 2"
   },
+  "Hyundai Santa Fe Hybrid (without HDA II, LFA2) 2025-26": {
+    "platform": "HYUNDAI_SANTA_FE_HEV_5TH_GEN",
+    "make": "Hyundai",
+    "brand": "hyundai",
+    "model": "Santa Fe Hybrid (without HDA II, LFA2)",
+    "year": [
+      "2025",
+      "2026"
+    ],
+    "package": "Lane Follow Assist 2"
+  },
   "Hyundai Santa Fe Plug-in Hybrid 2022-23": {
     "platform": "HYUNDAI_SANTA_FE_PHEV_2022",
     "make": "Hyundai",
@@ -2264,6 +2286,16 @@
     ],
     "package": "Smart Cruise Control (SCC)"
   },
+  "Kia Carnival (with HDA II) 2027": {
+    "platform": "KIA_CARNIVAL_4TH_GEN",
+    "make": "Kia",
+    "brand": "hyundai",
+    "model": "Carnival (with HDA II)",
+    "year": [
+      "2027"
+    ],
+    "package": "Highway Driving Assist II"
+  },
   "Kia Carnival (with HDA II, Australia only) 2025": {
     "platform": "KIA_CARNIVAL_4TH_GEN",
     "make": "Kia",
@@ -2340,16 +2372,6 @@
     ],
     "package": "All"
   },
-  "Kia EV6 (with HDA I) 2025": {
-    "platform": "KIA_EV6_2025",
-    "make": "Kia",
-    "brand": "hyundai",
-    "model": "EV6 (with HDA I)",
-    "year": [
-      "2025"
-    ],
-    "package": "Highway Driving Assist I"
-  },
   "Kia EV6 (with HDA II) 2022-24": {
     "platform": "KIA_EV6",
     "make": "Kia",
@@ -2382,6 +2404,17 @@
       "2022",
       "2023",
       "2024"
+    ],
+    "package": "Highway Driving Assist"
+  },
+  "Kia EV6 (without HDA II) 2025-26": {
+    "platform": "KIA_EV6_2025",
+    "make": "Kia",
+    "brand": "hyundai",
+    "model": "EV6 (without HDA II)",
+    "year": [
+      "2025",
+      "2026"
     ],
     "package": "Highway Driving Assist"
   },
@@ -2789,6 +2822,16 @@
     ],
     "package": "Smart Cruise Control (SCC)"
   },
+  "Kia Sportage (without HDA II) 2026": {
+    "platform": "KIA_SPORTAGE_2026",
+    "make": "Kia",
+    "brand": "hyundai",
+    "model": "Sportage (without HDA II)",
+    "year": [
+      "2026"
+    ],
+    "package": "Smart Cruise Control (SCC)"
+  },
   "Kia Sportage Hybrid 2023": {
     "platform": "KIA_SPORTAGE_5TH_GEN",
     "make": "Kia",
@@ -2808,6 +2851,16 @@
       "2026"
     ],
     "package": "Smart Cruise Control (SCC)"
+  },
+  "Kia Sportage Hybrid (with HDA II & LFA2) 2027": {
+    "platform": "KIA_SPORTAGE_HEV_2026",
+    "make": "Kia",
+    "brand": "hyundai",
+    "model": "Sportage Hybrid (with HDA II & LFA2)",
+    "year": [
+      "2027"
+    ],
+    "package": "Highway Driving Assist II & Lane Follow Assist 2"
   },
   "Kia Sportage Plug-in Hybrid 2023": {
     "platform": "KIA_SPORTAGE_5TH_GEN",
